@@ -1,0 +1,92 @@
+[
+  {
+    "id": 3,
+    "name": "Fareeda Usman",
+    "avatarUrl": "",
+    "content": "The food was excellent! We ordered the Charsi Karahi, and it was absolutely delicious. The ambiance was great, and the staff were respectful and friendly. Overall, it was an outstanding experience, and we will definitely be back.",
+    "rating": 5,
+    "isVerified": true,
+    "date": "2 weeks ago"
+  },
+  {
+    "id": 5,
+    "name": "Shayan Ahmed",
+    "avatarUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXbpk5U8p8xVw_jxAk5_EvyFesCAxVo_4h4avwhTWeofP0bx7ZkDA=w36-h36-p-rp-mo-br100",
+    "content": "Had an amazing experience at Butt Karahi in Mississauga! The Goat Karahi was absolutely delicious – tender, flavorful, and spiced just right. Each bite was packed with authentic taste, bringing the warmth and richness of traditional Pakistani flavors. Paired with fresh, hot roti, it was the perfect combination. The ambiance was great, and the service was quick and friendly. Highly recommend it for anyone craving genuine, mouth-watering karahi! Can’t wait to visit again.",
+    "rating": 5,
+    "isVerified": false,
+    "date": "3 weeks ago"
+  },
+  {
+    "id": 10,
+    "name": "Raheel Ali",
+    "avatarUrl": "",
+    "content": " First time here, came with members of my family, reserved beforehand, when we ordered the food we were told 40 min wait......but the wait was worth it...amazing food hands down, customer service, clean restaurant, have been to other karahi restaurants in Mississauga but this one is a eye opener. Definitely would recommend this to everyone - chicken karahi (medium spice should have gotten spicy), channa masala, chicken briyani, seekh kabobs both beef and chicken a side of fries.",
+    "rating": 5,
+    "isVerified": true,
+    "date": "a month ago"
+  },
+  {
+    "id": 7,
+    "name": "S D",
+    "avatarUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUn0g3vjX7MXgMI9jX3LnmuN48VBAPS-TOXNzjb8TAMtoRJiZX-=w36-h36-p-rp-mo-ba4-br100",
+    "content": "We had been wanting to try this place for a while. Our server was Khushi and she was wonderful and very sweet. The goat karahi is probably the best I have had in a while. The chicken tikka pieces are a bit large but nonetheless tasty. The chicken seekh kabab was the star of the show. Salads were served beautifully. I wanted to try the biryani but next time for sure. The roti was delicious. I didn’t like the mint margarita but that’s a personal preference of mine, my husband and family loved it. Overall a very clean restaurant with delicious food and excellent service.",
+    "rating": 5,
+    "isVerified": true,
+    "date": "a month ago"
+  },
+  {
+    "id": 8,
+    "name": "Usman Akram",
+    "avatarUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWq-2N9YaI85cIBvysmwc6uQ3Asy9eCOOtPI3vJoXVwOoq9CeDsnw=w36-h36-p-rp-mo-ba5-br100",
+    "content": "Butt Karahi A Taste of Pakistan in Mississauga Butt Karahi has quickly become a beloved Pakistani restaurant in Mississauga, offering a taste of authentic Pakistani cuisine that's simply irresistible. With a reputation for serving up some of the best karahi dishes in town, it's no wonder this place is always buzzing with hungry patrons. The Karahi Experience The star of the show, of course, is the karahi. Whether you opt for the classic chicken, lamb, or beef karahi, you're in for a flavor explosion. The rich, aromatic gravy is cooked to perfection, with the perfect balance of spices and heat. The meat is tender and succulent, and the dish is served with a generous portion of fluffy naan bread. Beyond the Karahi While the karahi dishes are undoubtedly the highlight, Butt Karahi also offers a variety of other delicious Pakistani specialties. The biryani is fragrant and flavorful, and the kebabs are grilled to juicy perfection. Don't forget to save room for the sweet treats, such as the gulab jamun and kheer, which are both incredibly satisfying. A Warm and Welcoming Atmosphere The atmosphere at Butt Karahi is warm and inviting. The staff is friendly and attentive, and the decor is simple yet comfortable. Whether you're dining with friends, family, or on a solo adventure, you'll feel right at home. Overall Impression If you're craving a taste of Pakistani cuisine that's both authentic and delicious, Butt Karahi is a must-visit. With its exceptional karahi dishes and friendly atmosphere, it's easy to see why this restaurant has become such a popular destination in Mississauga.",
+    "rating": 5,
+    "isVerified": true,
+    "date": "a month ago"
+  },
+  {
+    "id": 2,
+    "name": "Anum Adeel",
+    "avatarUrl": "",
+    "content": "I’ve tried Butt Karahi multiple times, and I must say, it has never disappointed me. Every time, they serve amazing and delicious food. Everything is so perfect that it keeps bringing you back for more. The ambiance, atmosphere, and their server Preet are all managed so well. Keep it up, Butt Karahi! You always make us feel at home 🇵🇰.",
+    "rating": 5,
+    "isVerified": true,
+    "date": "a months ago"
+  },
+  {
+    "id": 6,
+    "name": "Honda Accord",
+    "avatarUrl": "",
+    "content": "Food is really good specially chicken karahi. Spices and flavour are just right. Chicken tikka and chicken seekh kabab are ok as well. Their portion size is commendable. Lemonade is very refeshing. Remarkable customer service. Khushi has amazing customer service qualities. She makes sure that everything is served well. Upon her recommendation we have tried Rabri Falooda which has become the highlight of our experience.",
+    "rating": 5,
+    "isVerified": true,
+    "date": "2 months ago "
+  },
+  {
+    "id": 0,
+    "name": "Usama Ahmed",
+    "avatarUrl": "https://lh3.googleusercontent.com/a-/ALV-UjXAywsFVnWM7PXZiQKXjeniM7YvWvE2klShPeE-1qolazPqQsFZqw=w36-h36-p-rp-mo-ba5-br100",
+    "content": "I recently had dinner with my family at Butt Karahi, and it was an amazing experience! The Chicken Karahi was bursting with flavor, cooked to perfection with just the right amount of spice. But the real star of the show was the Goat Karahi—absolutely delicious, tender, and seasoned beautifully. The portions were generous, and the service was friendly and attentive, making us feel right at home. It's easily one of the best Pakistani dining experiences we've had in Mississauga. Highly recommend for anyone looking for authentic and tasty Pakistani food!",
+    "rating": 5,
+    "isVerified": true,
+    "date": "2 months ago"
+  },
+  {
+    "id": 11,
+    "name": "Nomads 7",
+    "avatarUrl": "https://lh3.googleusercontent.com/a-/ALV-UjUvXaqYPXxRQ8l0suwTqedZRhB_B8U7U3Fq2-KJJbdG6d2BGfoD=w36-h36-p-rp-mo-ba4-br100",
+    "content": " Butt Karahi serves incredible food with a biryani that’s truly mind-blowing and naan with chana daal that’s delicious. However, the long wait times are a major drawback; we had to wait over an hour on both visits, which is frustrating. The place gets really busy, and they clearly need more staff to handle the demand. If you’re patient enough to deal with the wait, the food is definitely worth it.",
+    "rating": 5,
+    "isVerified": true,
+    "date": "2 months ago"
+  },
+  {
+    "id": 1,
+    "name": "Mohammed Hadib Zuaizea",
+    "avatarUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWKr1uO46a8adiAyNyTTacsFSD1jUBLEmW_vcBAGFaGmWYsqO8s=w36-h36-p-rp-mo-ba2-br100",
+    "content": "Butt Karahi never disappoints, and their Crispy Fish is an absolute must-try! The fish was cooked to perfection—crispy on the outside and tender on the inside, with just the right amount of spice. The flavors were rich and authentic, reminding me of the best traditional dishes from home. The portion size was generous, and the presentation was top-notch. If you're looking for a place that serves mouthwatering fish with great service, Butt Karahi is the spot.",
+    "rating": 5,
+    "isVerified": true,
+    "date": "3 months ago"
+  }
+]

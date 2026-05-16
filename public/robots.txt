@@ -1,0 +1,13 @@
+# *
+User-agent: *
+Disallow: /private/
+
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://www.buttkarahicanada.com
+
+# Sitemaps
+Sitemap: https://www.buttkarahicanada.com/sitemap.xml
