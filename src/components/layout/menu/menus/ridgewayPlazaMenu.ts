@@ -7,9 +7,12 @@ import GRILLEDCHICKENSALAD from "@/public/menu/Grilled Chicken Salad.png";
 import villageFries from "@/public/menu/VILLAGE FRIES.webp";
 import crispyGarlicFries from "@/public/menu/CRISPY GARLIC FRIES.webp";
 import CRISPYDELIGHTTENDERS from "@/public/menu/CRISPYDELIGHTTENDERS.png";
+import Naggest from "@/public/menu/nuggetsandfries.png";
+import ParathaRole from "@/public/menu/PARATHA_ROLL_Tikka_Boti__Kabab-removebg-preview.png";
 import buttSpecialGoatKarahi from "@/public/menu/Butt special goat karahi.webp";
 import CharsiGoatKarahi from "@/public/menu/Charsi goat karahi.webp";
 import Beefkarahi from "@/public/menu/Butt special beef karahi.webp";
+import BeefCharsiKarahi from "@/public/menu/BEEFCHARSIKARAHI.webp";
 import ButtSpecialBoneInChicken from "@/public/menu/Butt special chicken karahi boon in.webp";
 import ButtSpecialBoneLessChicken from "@/public/menu/Butt special boneless chicken karahi.webp";
 import MakhmaliChickenKarahi from "@/public/menu/MakhmaliChickenKarahi.webp";
@@ -17,6 +20,10 @@ import CharsiChickenBoneInKarahi from "@/public/menu/Charsi Chicken Karahi.webp"
 import MalaiTikkaKarahi from "@/public/menu/MalaiTikkaKarahi.png";
 import chickenSeekhKabab from "@/public/menu/CHICKEN SEEKH KEBAB (3 PIECES).webp";
 import chickenTikeBoti from "@/public/menu/chickenTikeBoti.webp";
+import chicknMalaiBoti from "@/public/menu/CHICKEN MALAI BOTI.webp";
+import chickenBiryani from "@/public/menu/CHICKEN BIRYANI.webp";
+import chickenTikkaBiryani from "@/public/menu/chickenTikkaBiryani.webp";
+import MatarPulao from "@/public/menu/Matar Pulao.png";
 import Raita from "@/public/menu/Raita.webp";
 import mintRaita from "@/public/menu/mintRaita.webp";
 import KhatiMeethiChatni from "@/public/menu/KhatiMeethiChatni.webp";
@@ -30,6 +37,7 @@ import daalChanna from "@/public/menu/Daal Chana.webp";
 import lahoriChanna from "@/public/menu/Lahori ChannaNew.png";
 import plainNaan from "@/public/menu/plainNaan2.webp";
 import tandooriRoti from "@/public/menu/Tandoori roti.png";
+import khameeriRoti from "@/public/menu/Khameeri roti.png";
 import seaSameNaan from "@/public/menu/Sesame naan.png";
 import kalvanjiNaan from "@/public/menu/kalvanjiNaan.webp";
 import butterNaan from "@/public/menu/BUTTER NAAN.png";
@@ -199,6 +207,24 @@ const ridgewayPlazaMenu: MenuStructure = {
             description:
                 "Juicy chicken strips wrapped in a golden, crunchy coating tender inside, crispy outside, and perfect with any dip.",
         },
+        {
+            id: 4,
+            title: "CHICKEN NUGGETS AND FRIES",
+            image: Naggest,
+            price: 9.99,
+            category: "Kids Menu",
+            description:
+                "Crispy chicken nuggets served hot with golden fries, making a classic comfort-food combo.Perfectly seasoned, crunchy on the outside and tender inside—great for a quick, satisfying snack or meal .",
+        },
+        {
+            id: 5,
+            title: "PARATHA ROLL (Tikka Boti / Kabab)",
+            image: ParathaRole,
+            price: 11.99,
+            category: "Kids Menu",
+            description:
+                "Succulent grilled chicken tikka or chicken/beef kabab paired with a fresh veggie medley, wrapped in warm paratha and served alongside crispy fries. This tasty roll is a fun and flavorful way for kids to enjoy their meal, combining protein and veggies in one delicious bite.",
+        },
     ],
     Karahi: [
         {
@@ -245,6 +271,16 @@ const ridgewayPlazaMenu: MenuStructure = {
         },
         {
             id: 5,
+            title: "VEAL CHARSI KARAHI",
+            image: BeefCharsiKarahi,
+            priceFull: 54.99,
+            priceHalf: 36.99,
+            category: "Karahi",
+            description:
+                "Enjoy tender veal prepared in the traditional Charsi method, stir-fried with a savory blend of salt and black pepper. The bold flavors highlight the meat's natural goodness, making it a favorite for sharing with friends and family",
+        },
+        {
+            id: 6,
             title: "BUTT SPECIAL CHICKEN KARAHI (BONE-IN)",
             priceFull: 46.99,
             priceHalf: 30.99,
@@ -255,7 +291,7 @@ const ridgewayPlazaMenu: MenuStructure = {
                 "Enjoy bone-in chicken simmered in a rich, tangy gravy infused with our signature spices. This dish offers a hearty, flavorful experience, making it a popular choice for chicken lovers seeking something special with every bite.",
         },
         {
-            id: 6,
+            id: 7,
             title: "BUTT SPECIAL CHICKEN KARAHI (BONELESS)",
             image: ButtSpecialBoneLessChicken,
 
@@ -266,7 +302,7 @@ const ridgewayPlazaMenu: MenuStructure = {
                 "Butt Special Chicken Karahi Boneless is a flavorful, rich dish where tender boneless chicken is cooked in a wok with a blend of aromatic spices, fresh tomatoes, and green chilies. The dish is finished with a touch of ginger, cilantro, and a splash of lemon juice, creating a savory and spicy experience.",
         },
         {
-            id: 7,
+            id: 8,
             title: "CHARSI CHICKEN KARAHI (BONE-IN)",
             priceFull: 46.99,
             priceHalf: 30.99,
@@ -277,7 +313,7 @@ const ridgewayPlazaMenu: MenuStructure = {
                 "Enjoy Bone in Chicken prepared in traditional charsi style, seasoned simply with salt and black pepper. This dish emphasizes natural chicken flavors, delivering a comforting meal that pair wonderfully with naan/bread.",
         },
         {
-            id: 8,
+            id: 9,
             title: "MAKHMALI CHICKEN KARAHI",
             image: MakhmaliChickenKarahi,
             priceFull: 46.99,
@@ -287,7 +323,7 @@ const ridgewayPlazaMenu: MenuStructure = {
                 "Experience the tender chicken immersed in a buttery, creamy sauce with a perfect blend of spices, all served in a sizzling karahi. Each bite offers a luxurious, comforting taste that pairs beautifully with freshly baked naan or steamed rice. A dish that brings the authentic flavors of the Pakistani kitchen right to your table.",
         },
         {
-            id: 9,
+            id: 10,
             title: "TIKKA KARAHI",
             price: 29.99,
             category: "Karahi",
@@ -296,7 +332,7 @@ const ridgewayPlazaMenu: MenuStructure = {
                 "Tender boneless chicken simmered in a rich blend of creamy butter, fresh cream, and a signature special sauce, delivering a decadent and aromatic delight.",
         },
         {
-            id: 10,
+            id: 11,
             title: "KABAB KARAHI (Chicken/Beef)",
             price: 29.99,
             category: "Karahi",
@@ -317,22 +353,21 @@ const ridgewayPlazaMenu: MenuStructure = {
         },
         {
             id: 2,
-            title: "BEEF SEEKH KEBAB ( 3 PIECES )",
-            price: 18.99,
-            category: "BBQ",
-            image: BeefSeekhKabab,
-
-            description:
-                "Savory, spiced beef mince, skillfully grilled in a traditional clay oven, ensuring a juicy and aromatic experience. Each kebab is paired with zesty chutney that enhances the flavor profile, making it a perfect appetizer that will leave you wanting more.",
-        },
-        {
-            id: 3,
             title: "CHICKEN SEEKH KEBAB (3 PIECES)",
             price: 17.99,
             category: "BBQ",
             image: chickenSeekhKabab,
             description:
                 "Ground chicken mixed with onion, ginger, garlic, and a medley of spices, expertly grilled in a traditional clay oven. Each kebab is juicy and flavorful, perfectly paired with our delicious chutney that enhances its rich taste and offers a delightful experience.",
+        },
+        {
+            id: 3,
+            title: "BEEF SEEKH KEBAB ( 3 PIECES )",
+            price: 18.99,
+            category: "BBQ",
+            image: BeefSeekhKabab,
+            description:
+                "Savory, spiced beef mince, skillfully grilled in a traditional clay oven, ensuring a juicy and aromatic experience. Each kebab is paired with zesty chutney that enhances the flavor profile, making it a perfect appetizer that will leave you wanting more.",
         },
         {
             id: 4,
@@ -345,6 +380,15 @@ const ridgewayPlazaMenu: MenuStructure = {
         },
         {
             id: 5,
+            title: "CHICKEN MALAI BOTI ( 5 PIECES )",
+            price: 18.99,
+            category: "BBQ",
+            image: chicknMalaiBoti,
+            description:
+                "Tender, creamy-marinated chicken bites, perfectly grilled in a traditional clay oven. Each bite is infused with rich flavors that melt in your mouth, accompanied by flavorful chutney that complements the dish beautifully, enhancing your BBQ experience.",
+        },
+        {
+            id: 6,
             title: "MIX BAR B Q PLATTER",
             price: 54.99,
             category: "BBQ",
@@ -356,54 +400,80 @@ const ridgewayPlazaMenu: MenuStructure = {
     RiceCreations: [
         {
             id: 1,
+            title: "CHICKEN BIRYANI",
+            price: 18.99,
+            image: chickenBiryani,
+            category: "Rice Creations",
+            description:
+                "Fragrant Basmati rice infused with succulent chicken and a blend of our unique, signature spices for an unforgettable taste. Each bite transports you to a realm of rich flavors, making this biryani a timeless favorite that rice lovers can't resist enjoying",
+        },
+        {
+            id: 2,
+            title: "CHICKEN TIKKA BIRYANI",
+            price: 18.99,
+            image: chickenTikkaBiryani,
+            category: "Rice Creations",
+            description:
+                "Aromatic Basmati rice layered with tender, spiced chicken tikka and a distinctive mix of our handpicked seasonings for an unforgettable taste. The robust flavors of chicken tikka beautifully complement the rice, creating a harmonious and satisfying meal.",
+        },
+        {
+            id: 3,
             title: "VEAL PULAO",
             price: 22.99,
-            category: "RiceCreations",
             image: YakhniPulao,
+            category: "Rice Creations",
             description:
                 "Aromatic long-grain rice simmered in a flavorful veal yakhni, infused with whole spices for a deep, traditional taste. Tender veal pieces and fragrant broth come together to create a warm, comforting pulao with rich, soulful flavor in every spoonful.",
         },
         {
-            id: 2,
+            id: 4,
+            title: "MATAR PULAO",
+            price: 10.99,
+            image: MatarPulao,
+            category: "Rice Creations",
+            description:
+                "Fragrant basmati rice dish cooked with tender green peas and a blend of aromatic spices creating a light and flavorful dish, served with refreshing mint Raita for a perfect balance of taste and texture.",
+        },
+        {
+            id: 5,
             title: "NEW YORK STYLE GYRO",
             price: 17.99,
-            category: "RiceCreations",
+            category: "Rice Creations",
             image: NyStyleGyro,
             description:
                 "Tender chicken served over seasoned rice, drizzled with a tangy garlic-spice sauce, garnished with olives, crisp lettuce, juicy tomatoes, and refreshing cucumber for the perfect crunch. This dish is a delightful fusion of flavors and textures in every bite.",
         },
         {
-            id: 3,
-            title: "SIZZLING KEBAB ON THE RICE",
-            price: 18.99,
-            category: "RiceCreations",
-            image: sizzlingKababOnRice,
-            description:
-                "Grilled Chicken kebab served over fragrant rice, accompanied by a crisp garden salad and our house-special sauce. This dish offers a perfect balance of savory warmth, vibrant flavor, and refreshing texture.",
-        },
-        {
-            id: 4,
-            title: "CRISPY FISH ON THE RICE",
-            price: 18.99,
-            category: "RiceCreations",
-            image: FishOnRice,
-            description:
-                "Succulently seasoned, crunchy fried fish served on a bed of fragrant rice, paired with a vibrant garden salad and our signature sauce. This dish delivers a delightful crunch, rich flavor, and refreshing contrast that elevates your meal to a new level of satisfaction.",
-        },
-        {
-            id: 5,
+            id: 6,
             title: "TIKKA ON THE RICE",
             price: 18.99,
-            category: "RiceCreations",
+            category: "Rice Creations",
             image: TikkaOnRice,
             description:
                 "Savory tikka served over fragrant rice, paired with a crisp garden salad and our house-made sauce. This combination delivers a satisfying crunch, rich flavors, and refreshing balance, making each element complement the other in a delightful dining experience.",
         },
         {
-            id: 6,
+            id: 7,
+            title: "SIZZLING KEBAB ON THE RICE",
+            price: 18.99,
+            category: "Rice Creations",
+            image: sizzlingKababOnRice,
+            description:
+                "Grilled Chicken kebab served over fragrant rice, accompanied by a crisp garden salad and our house-special sauce. This dish offers a perfect balance of savory warmth, vibrant flavor, and refreshing texture.",
+        },
+        {
+            id: 8,
+            title: "CRISPY FISH ON THE RICE",
+            price: 18.99,
+            category: "Rice Creations",
+            image: FishOnRice,
+            description:
+                "Succulently seasoned, crunchy fried fish served on a bed of fragrant rice, paired with a vibrant garden salad and our signature sauce. This dish delivers a delightful crunch, rich flavor, and refreshing contrast that elevates your meal to a new level of satisfaction.",
+        },
+        {
+            id: 9,
             title: "WHITE RICE",
             image: whiteRice,
-
             price: 5.99,
             category: "Rice Creations",
             description:
@@ -508,6 +578,15 @@ const ridgewayPlazaMenu: MenuStructure = {
         },
         {
             id: 6,
+            title: "KHAMEERI ROTI",
+            price: 2.99,
+            category: "Naan and Breads",
+            image: khameeriRoti,
+            description:
+                "Mughal yeast bread that is light and fluffy, making it perfect for curries. Its airy texture and subtle tang complement rich sauces beautifully, ideal for sopping up gravies while providing a deliciously satisfying chew.",
+        },
+        {
+            id: 7,
             title: "KALVANJI NAAN",
             price: 3.49,
             category: "Naan and Breads",
@@ -555,6 +634,15 @@ const ridgewayPlazaMenu: MenuStructure = {
         },
         {
             id: 5,
+            title: "ICE-CREAM",
+            image: iceCream,
+            price: 4.99,
+            category: "Desserts",
+            description:
+                "Enjoy two scoops of your favorite ice cream! This treat promises creamy, refreshing indulgence, perfect for satisfying any sweet tooth while offering a variety of flavors to suit every palate and preference.",
+        },
+        {
+            id: 6,
             title: "RABRI GULAB JAMAN",
             price: 9.99,
             category: "Desserts",
@@ -563,22 +651,13 @@ const ridgewayPlazaMenu: MenuStructure = {
                 "Soft, warm Gulab jamuns soaked in fragrant sugar syrup and served over thick, creamy rabri. This rich fusion of velvety sweetness and traditional flavor creates a decadent dessert that melts in every bite.",
         },
         {
-            id: 6,
-            title: "GULAB JAMAN (3 Pieces)",
+            id: 7,
+            title: "PAKISTANI GULAB JAMAN (3 Pieces)",
             price: 5.99,
             category: "Desserts",
             image: gulabJaman,
             description:
-                "Golden-hued, deep-fried dessert balls soaked in luscious sugar syrup. These soft, melt-in-your-mouth treats balance sweetness and warmth for a delightful experience.",
-        },
-        {
-            id: 7,
-            title: "ICE-CREAM",
-            image: iceCream,
-            price: 4.99,
-            category: "Desserts",
-            description:
-                "Enjoy two scoops of your favorite ice cream! This treat promises creamy, refreshing indulgence, perfect for satisfying any sweet tooth while offering a variety of flavors to suit every palate and preference.",
+                "Golden-hued, deep-fried dessert balls soaked in luscious sugar syrup. These soft, melt-in-your-mouth treats are a staple of Indian cuisine, balancing sweetness and warmth, ensuring each bite is a delightful experience.",
         },
     ],
     ADDONS: [
