@@ -657,7 +657,7 @@ const ridgewayPlazaMenu: MenuStructure = {
             category: "Desserts",
             image: gulabJaman,
             description:
-                "Golden-hued, deep-fried dessert balls soaked in luscious sugar syrup. These soft, melt-in-your-mouth treats are a staple of Indian cuisine, balancing sweetness and warmth, ensuring each bite is a delightful experience.",
+                "Golden-hued, deep-fried dessert balls soaked in luscious sugar syrup. These soft, melt-in-your-mouth treats balance sweetness and warmth for a delightful experience.",
         },
     ],
     ADDONS: [

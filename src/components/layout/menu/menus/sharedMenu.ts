@@ -354,17 +354,17 @@ const menu: MenuStructure = {
       description:
         "Enjoy bone-in chicken simmered in a rich, tangy gravy infused with our signature spices. This dish offers a hearty, flavorful experience, making it a popular choice for chicken lovers seeking something special with every bite.",
     },
-    {
-      id: 17,
-      title: "DESI (ORGANIC) CHICKEN KARAHI (BONE-IN)",
-      priceFull: 46.99,
-      // priceHalf: 30.99,
-      image: organicchickenkarahi,
+    // {
+    //   id: 17,
+    //   title: "DESI (ORGANIC) CHICKEN KARAHI (BONE-IN)",
+    //   priceFull: 46.99,
+    //   // priceHalf: 30.99,
+    //   image: organicchickenkarahi,
 
-      category: "Karahi",
-      description:
-        "Enjoy bone-in desi chicken simmered in a rich, tangy gravy infused with our signature spices. This dish offers a hearty, flavorful experience, making it a popular choice for chicken lovers seeking something special with every bite.",
-    },
+    //   category: "Karahi",
+    //   description:
+    //     "Enjoy bone-in desi chicken simmered in a rich, tangy gravy infused with our signature spices. This dish offers a hearty, flavorful experience, making it a popular choice for chicken lovers seeking something special with every bite.",
+    // },
     {
       id: 10,
       title: "BUTT SPECIAL CHICKEN KARAHI (BONELESS)",
